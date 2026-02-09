@@ -1,0 +1,14 @@
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\bin\Debug\net8.0\pierwszy_c#.exe
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\bin\Debug\net8.0\pierwszy_c#.deps.json
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\bin\Debug\net8.0\pierwszy_c#.runtimeconfig.json
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\bin\Debug\net8.0\pierwszy_c#.dll
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\bin\Debug\net8.0\pierwszy_c#.pdb
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\obj\Debug\net8.0\pierwszy_c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\obj\Debug\net8.0\pierwszy_c#.AssemblyInfoInputs.cache
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\obj\Debug\net8.0\pierwszy_c#.AssemblyInfo.cs
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\obj\Debug\net8.0\pierwszy_c#.csproj.CoreCompileInputs.cache
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\obj\Debug\net8.0\pierwszy_c#.dll
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\obj\Debug\net8.0\refint\pierwszy_c#.dll
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\obj\Debug\net8.0\pierwszy_c#.pdb
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\obj\Debug\net8.0\pierwszy_c#.genruntimeconfig.cache
+C:\Users\macie\OneDrive\Pulpit\Robione_projekty_(nie_studia)\Cpp\pierwszy_c#\pierwszy_c#\obj\Debug\net8.0\ref\pierwszy_c#.dll
